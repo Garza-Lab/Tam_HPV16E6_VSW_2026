@@ -5,7 +5,7 @@ Code and data accompanying **"Chemical Similarity Analysis of a Structure-Based 
 
 ## Repository Contents
 - `analysis/analyze_trajectories.py`: Script for creating time-series and kernel density estimate plots for Figures 8, 9, S1, and S2.
-- `analysis/analyze_vsw.py`: Script for dimension reduction of virtual screening outputs for Figure 4.
+- `analysis/analyze_vsw.ipynb`: Script for dimension reduction of virtual screening outputs for Figure 4.
 - `data/mmgbsa/`: .CSV files of MM/GBSA energy predictions for each replicate trajectory, named `{compound}_mmgbsa_{replicate}.csv`.
 - `data/rmsd/`: .DAT files of ligand-protein RMSD for each replicate trajectory, named `{compound}_rmsd_{replicate}.dat`.
 - `data/vsw/`: .CSV files of docking scores and MM/GBSA predictions for controls and hits.
