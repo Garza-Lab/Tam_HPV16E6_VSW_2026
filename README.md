@@ -1,4 +1,4 @@
-# HPV16E6_VSW
+# Tam_HPV16E6_VSW_2026
 Code and data accompanying **"Chemical Similarity Analysis of a Structure-Based Virtual Screening Identifies a Dihydrobenzo[h]quinazolinyl-Pyrazole Carboxamide Scaffold Targeting HPV-16 E6"** by Ian Tam, Andrew Chung, Liam Kwak, and Roberto Garza-López (Pomona College).
 - Paper: Tam, I.; Chung, A.; Kwak, L.; Garza-López, R.A.; _ChemRxiv_ 2026. https://doi.org/10.26434/chemrxiv-2026-64n5z.
 - Trajectories: Zenodo, _to be uploaded._
